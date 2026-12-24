@@ -6,7 +6,7 @@
 
 This contains everything you need to run your app locally.
 
-View your app in AI Studio: https://ai.studio/apps/ba22b5f7-5b42-43e0-87b4-e565763315e7
+Live demo available at : https://veranda-meet.ai.studio/
 
 ## Run Locally
 
