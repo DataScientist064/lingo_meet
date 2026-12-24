@@ -1,0 +1,31 @@
+{
+  "meetings": {
+    "djb-ckky-hft": {
+      "code": "djb-ckky-hft",
+      "title": "Smoke test room",
+      "description": "",
+      "hostName": "Test",
+      "hostTokenHash": "6eacf8930e95f992dfd08c3f8c2f18eaa1d86bb1940e8afc8ea8ccea2673c92a",
+      "passcodeHash": "0e14bc5df3ee6302c09333aa767b21e7b64561a778d44a296f9ddd0fe465d902",
+      "passcodeSalt": "a6b727f9e494da48d716ea7e208ecd6d",
+      "kind": "scheduled",
+      "scheduledFor": null,
+      "durationMinutes": 45,
+      "invitees": [],
+      "waitingRoom": true,
+      "locked": false,
+      "allowChat": true,
+      "allowScreenShare": true,
+      "allowReactions": true,
+      "notes": "",
+      "createdAt": "2026-12-23T13:01:47.862Z",
+      "endedAt": null,
+      "peakParticipants": 0,
+      "messages": [],
+      "polls": [],
+      "questions": [],
+      "strokes": []
+    }
+  },
+  "feedback": []
+}

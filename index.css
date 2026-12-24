@@ -1,0 +1,133 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream-50: #fcfaf6;
+  --color-cream-100: #faf6f0;
+  --color-cream-200: #f3ece1;
+  --color-cream-300: #e8ded0;
+  --color-almond-border: #e1d6c8;
+
+  --color-peach-50: #fff5ee;
+  --color-peach-100: #fce9dc;
+  --color-peach-200: #f6d1b8;
+  --color-peach-300: #efb28e;
+  --color-peach-500: #d98258;
+  --color-peach-700: #a44d2a;
+
+  --color-pistachio-50: #f2f7ef;
+  --color-pistachio-100: #e2eee0;
+  --color-pistachio-200: #c7dec2;
+  --color-pistachio-300: #9dc295;
+  --color-pistachio-500: #5a8756;
+  --color-pistachio-700: #395e3a;
+  --color-pistachio-800: #2a472b;
+
+  --color-espresso-900: #262420;
+  --color-espresso-700: #4c463d;
+  --color-espresso-500: #6f675c;
+  --color-espresso-400: #8e8579;
+
+  --color-coral-600: #c24136;
+  --color-coral-700: #a33329;
+
+  --font-display: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html,
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-cream-100);
+    color: var(--color-espresso-900);
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  button,
+  [role="button"] {
+    cursor: pointer;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid var(--color-pistachio-700);
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@keyframes floatUpFade {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.88);
+  }
+  15% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+  80% {
+    opacity: 1;
+    transform: translateY(-160px) scale(1.06);
+  }
+  100% {
+    opacity: 0;
+    transform: translateY(-220px) scale(0.95);
+  }
+}
+
+.animate-reaction-float {
+  animation: floatUpFade 3.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+@keyframes softSlideIn {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-soft-in {
+  animation: softSlideIn 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Custom subtle scrollbars for drawers and meeting lists */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d8ccbd;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #bfb09e;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-reaction-float,
+  .animate-soft-in {
+    animation: none;
+    transition: none;
+  }
+}
